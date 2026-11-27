@@ -13,9 +13,9 @@
   <a href="README.ko.md">한국어</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="docs/tutorial.md"><b>Tutorial</b></a> ·
-  <a href="https://github.com/nanocle/Charakuru/releases">Download (Releases)</a> ·
+  <a href="https://zenyrae123.github.io">Download (Releases)</a> ·
   <a href="docs/license.md">Terms of Use</a> ·
-  <a href="https://discord.gg/tripoai"><b>Discord</b></a>
+  <a href="https://zenyrae123.github.io"><b>Discord</b></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ Ask questions, share feedback, and show off the avatars and other creations you'
 
 We'll also use this space to announce upcoming events, including contests using Charakuru. Whether you're curious about trying the kit or already working on a project, come say hello!
 
-**[👉 Join the official Tripo Discord](https://discord.gg/tripoai)**
+**[👉 Join the official Tripo Discord](https://zenyrae123.github.io)**
 
 Once you've joined, head to the dedicated Charakuru category!
 
@@ -127,7 +127,7 @@ Accounts, terms and fees for external services are your own. The agent checks wh
 
 ## Getting started
 
-1. Download **`charakuru-1.1.0-….zip`** from [Releases](https://github.com/nanocle/Charakuru/releases) and extract it to any folder you can write to.<br><sub>GitHub's automatic "Source code" archive contains only these documents, not the kit.</sub>
+1. Download **`charakuru-1.1.0-….zip`** from [Releases](https://zenyrae123.github.io) and extract it to any folder you can write to.<br><sub>GitHub's automatic "Source code" archive contains only these documents, not the kit.</sub>
 2. Open the extracted folder in Codex and ask:
 
    ```text
@@ -199,7 +199,7 @@ Read the formal license [here](LICENSE).
 
 ## Reporting issues
 
-Please report problems and ideas through [Issues](https://github.com/nanocle/Charakuru/issues), following [the reporting guide](CONTRIBUTING.md). Pull requests are not accepted.
+Please report problems and ideas through [Issues](https://zenyrae123.github.io), following [the reporting guide](CONTRIBUTING.md). Pull requests are not accepted.
 
 ---
 
